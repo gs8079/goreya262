@@ -52,17 +52,29 @@ export function Home() {
         <div className="grid grid-cols-2 gap-3">
           <Link
             to="/order"
-            className="flex flex-col items-center justify-center bg-orange-50 rounded-[28px] p-6 border border-orange-100"
+            className="flex flex-col items-center justify-center bg-orange-50 rounded-[28px] p-6 border border-orange-100 overflow-hidden"
           >
-            <UtensilsCrossed size={32} className="text-orange-500 mb-2" />
+            <img
+              src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=120&h=80&fit=crop"
+              alt="주문하기"
+              className="w-16 h-16 object-cover rounded-xl mb-2"
+              loading="eager"
+            />
+            <UtensilsCrossed size={28} className="text-orange-500 mb-1" />
             <span className="font-bold text-gray-800">주문하기</span>
             <span className="text-xs text-gray-500 mt-0.5">배달 & 포장</span>
           </Link>
           <Link
             to="/service"
-            className="flex flex-col items-center justify-center bg-blue-50 rounded-[28px] p-6 border border-blue-100"
+            className="flex flex-col items-center justify-center bg-blue-50 rounded-[28px] p-6 border border-blue-100 overflow-hidden"
           >
-            <Shirt size={32} className="text-primary mb-2" />
+            <img
+              src="https://images.unsplash.com/photo-1582735689369-4fe89db7114c?w=120&h=80&fit=crop"
+              alt="세탁예약"
+              className="w-16 h-16 object-cover rounded-xl mb-2"
+              loading="eager"
+            />
+            <Shirt size={28} className="text-primary mb-1" />
             <span className="font-bold text-gray-800">세탁예약</span>
             <span className="text-xs text-gray-500 mt-0.5">집앞 수거/배송</span>
           </Link>
